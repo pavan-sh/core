@@ -8,7 +8,7 @@ The migration build runs in Vue 2 mode by default - most public APIs behave exac
 
 - Upgrading a Vue 2 application to Vue 3 (with [limitations](#known-limitations))
 - Migrating a library to support Vue 3
-- For experienced Vue 2 developers who have not tried Vue 3 yet, the migration build can be used in place of Vue 3 to help learn the difference between versions.
+- For experienced Vue 2 developers who have not tried Vue 3 yet, the migration build can be used in place of Vue 3 to help learn the differences between versions.
 
 ### Known Limitations
 
